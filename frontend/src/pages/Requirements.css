@@ -1,0 +1,30 @@
+.req-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.req-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.req-header h2 {
+    margin: 0;
+}
+
+.req-logout-button {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background: white;
+}
+
+.req-error {
+    color: red;
+    font-size: 14px;
+}

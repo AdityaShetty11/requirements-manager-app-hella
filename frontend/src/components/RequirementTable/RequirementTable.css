@@ -1,0 +1,39 @@
+.req-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.req-th {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 2px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.req-td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.req-badge {
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.req-badge--open {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.req-badge--processed {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.req-badge--obsolete {
+    background: #f3f4f6;
+    color: #6b7280;
+}
